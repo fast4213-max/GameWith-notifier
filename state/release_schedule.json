@@ -263,12 +263,12 @@
       "url": "https://gamewith.jp/gamedb/18620"
     },
     "18638": {
-      "date_text": "26年11月",
+      "date_text": "12月3日",
       "image_url": "https://img.gamewith.jp/gamedb/games/icons/bf9f06cd824dad6ba0e614147480db82.jpg",
-      "last_seen": "2026-11-30",
-      "notified": false,
-      "precision": "month",
-      "title": "コールサイン：KEDR",
+      "last_seen": "2026-12-01",
+      "notified": true,
+      "precision": "day",
+      "title": "コールサイン - KEDR",
       "url": "https://gamewith.jp/gamedb/18638"
     },
     "18641": {
