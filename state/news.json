@@ -1,6 +1,9 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/7406/articles/66511",
+    "gamedb/7965/articles/66509",
+    "gamedb/7432/articles/66516",
     "gamedb/10424/articles/66508",
     "gamedb/18638/articles/63833",
     "gamedb/1068/articles/66515",
@@ -1555,7 +1558,9 @@
     "gamedb/7406/articles/64431": "2026-10-15T19:20+09:00",
     "gamedb/7406/articles/65115": "2026-11-04T22:20+09:00",
     "gamedb/7406/articles/65836": "2026-11-16T20:00+09:00",
+    "gamedb/7406/articles/66511": "2026-12-01T17:00+09:00",
     "gamedb/7417/articles/65495": "2026-11-09T17:54+09:00",
+    "gamedb/7432/articles/66516": "2026-12-01T16:29+09:00",
     "gamedb/7463/articles/66145": "2026-11-23T14:49+09:00",
     "gamedb/7474/articles/64778": "2026-10-22T17:20+09:00",
     "gamedb/7533/articles/65424": "2026-11-06T15:40+09:00",
@@ -1593,6 +1598,7 @@
     "gamedb/7965/articles/63964": "2026-10-02T11:40+09:00",
     "gamedb/7965/articles/64273": "2026-10-13T12:40+09:00",
     "gamedb/7965/articles/64682": "2026-10-21T15:00+09:00",
+    "gamedb/7965/articles/66509": "2026-12-01T16:50+09:00",
     "gamedb/798/articles/65625": "2026-11-11T15:40+09:00",
     "gamedb/799/articles/64897": "2026-10-26T13:00+09:00",
     "gamedb/8001/articles/66365": "2026-11-27T13:13+09:00",
