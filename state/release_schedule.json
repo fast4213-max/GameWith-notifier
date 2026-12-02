@@ -423,6 +423,15 @@
       "precision": "day",
       "title": "モンスターハンターアウトランダーズ",
       "url": "https://gamewith.jp/gamedb/8636"
+    },
+    "9161": {
+      "date_text": "27年1月",
+      "image_url": "https://img.gamewith.jp/gamedb/games/icons/6b2c40103012b560ac371b4d17c2bf37.jpg",
+      "last_seen": "2026-12-02",
+      "notified": false,
+      "precision": "month",
+      "title": "コリラックマのねじ巻きレンジャー ～とびだせおもちゃの箱～",
+      "url": "https://gamewith.jp/gamedb/9161"
     }
   },
   "last_parse_error": null,
