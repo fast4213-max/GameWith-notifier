@@ -110,11 +110,11 @@
       "url": "https://gamewith.jp/gamedb/17667"
     },
     "17795": {
-      "date_text": "26年11月",
+      "date_text": "12月10日",
       "image_url": "https://img.gamewith.jp/gamedb/games/icons/27a5a9a91ae4a9eeb24abc3017e31220.jpg",
-      "last_seen": "2026-11-30",
-      "notified": false,
-      "precision": "month",
+      "last_seen": "2026-12-02",
+      "notified": true,
+      "precision": "day",
       "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
       "url": "https://gamewith.jp/gamedb/17795"
     },
