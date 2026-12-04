@@ -1,6 +1,8 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/19405/articles/66758",
+    "gamedb/article/show/594213",
     "gamedb/4417/articles/66796",
     "gamedb/19147/articles/66793",
     "gamedb/8463/articles/66791",
@@ -1458,6 +1460,7 @@
     "gamedb/19374/articles/66602": "2026-12-02T18:20+09:00",
     "gamedb/19396/articles/66695": "2026-12-03T15:50+09:00",
     "gamedb/19403": "2026-12-04T14:00+09:00",
+    "gamedb/19405/articles/66758": "2026-12-04T19:00+09:00",
     "gamedb/1990/articles/64002": "2026-10-05T11:20+09:00",
     "gamedb/2022/articles/64631": "2026-10-20T13:30+09:00",
     "gamedb/2022/articles/66176": "2026-11-24T16:20+09:00",
@@ -1791,6 +1794,7 @@
     "gamedb/article/show/588422": "2026-11-19T10:30+09:00",
     "gamedb/article/show/594061": "2026-12-04T16:50+09:00",
     "gamedb/article/show/594062": "2026-12-04T17:04+09:00",
+    "gamedb/article/show/594213": "2026-12-04T18:03+09:00",
     "gaming-pc/590521": "2026-11-27T18:00+09:00",
     "lp.gamewith.jp/aniimo/vtuber_vol1-1": "2026-10-05T18:00+09:00",
     "lp.gamewith.jp/chaoszeronightmare/vtubers-vol3": "2026-11-11T18:00+09:00",
