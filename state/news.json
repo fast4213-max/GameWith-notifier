@@ -1,6 +1,7 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/article/show/595406",
     "gamedb/13697/articles/67215",
     "gamedb/13840/articles/67197",
     "gamedb/13482/articles/66914",
@@ -1965,6 +1966,7 @@
     "gamedb/article/show/594213": "2026-12-04T18:03+09:00",
     "gamedb/article/show/594971": "2026-12-09T19:09+09:00",
     "gamedb/article/show/595081": "2026-12-10T14:34+09:00",
+    "gamedb/article/show/595406": "2026-12-12T18:29+09:00",
     "gaming-pc/590521": "2026-11-27T18:00+09:00",
     "lp.gamewith.jp/aniimo/vtuber_vol1-1": "2026-10-05T18:00+09:00",
     "lp.gamewith.jp/chaoszeronightmare/vtubers-vol3": "2026-11-11T18:00+09:00",
