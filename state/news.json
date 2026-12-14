@@ -1,6 +1,10 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/16323/articles/67159",
+    "gamedb/13482/articles/67235",
+    "lp.gamewith.jp/shiroganenoshiro/vtubers-vol1",
+    "gamedb/19550/articles/67234",
     "gamedb/2498/articles/67228",
     "gamedb/19549",
     "gamedb/805/articles/67201",
@@ -1198,6 +1202,7 @@
     "gamedb/13482/articles/65216": "2026-11-02T18:32+09:00",
     "gamedb/13482/articles/66809": "2026-12-05T21:30+09:00",
     "gamedb/13482/articles/66914": "2026-12-12T11:00+09:00",
+    "gamedb/13482/articles/67235": "2026-12-14T12:00+09:00",
     "gamedb/13529/articles/65990": "2026-11-19T11:50+09:00",
     "gamedb/13529/articles/66028": "2026-11-19T16:39+09:00",
     "gamedb/13553/articles/63948": "2026-10-01T19:10+09:00",
@@ -1301,6 +1306,7 @@
     "gamedb/16323/articles/64650": "2026-10-20T19:00+09:00",
     "gamedb/16323/articles/66210": "2026-11-25T17:26+09:00",
     "gamedb/16323/articles/66757": "2026-12-04T17:00+09:00",
+    "gamedb/16323/articles/67159": "2026-12-14T12:00+09:00",
     "gamedb/16331/articles/64949": "2026-10-27T13:40+09:00",
     "gamedb/16367/articles/63851": "2026-10-01T12:00+09:00",
     "gamedb/1639/articles/64097": "2026-10-07T19:50+09:00",
@@ -1602,6 +1608,7 @@
     "gamedb/19503": "2026-12-10T14:00+09:00",
     "gamedb/19504/articles/67050": "2026-12-10T16:10+09:00",
     "gamedb/19549": "2026-12-14T10:30+09:00",
+    "gamedb/19550/articles/67234": "2026-12-14T11:30+09:00",
     "gamedb/1990/articles/64002": "2026-10-05T11:20+09:00",
     "gamedb/2022/articles/64631": "2026-10-20T13:30+09:00",
     "gamedb/2022/articles/66176": "2026-11-24T16:20+09:00",
@@ -1976,6 +1983,7 @@
     "gaming-pc/590521": "2026-11-27T18:00+09:00",
     "lp.gamewith.jp/aniimo/vtuber_vol1-1": "2026-10-05T18:00+09:00",
     "lp.gamewith.jp/chaoszeronightmare/vtubers-vol3": "2026-11-11T18:00+09:00",
+    "lp.gamewith.jp/shiroganenoshiro/vtubers-vol1": "2026-12-14T12:00+09:00",
     "lp.gamewith.jp/wutheringwaves/vtuber_vol1": "2026-10-16T18:00+09:00",
     "pc/article/show/4449": "2026-11-18T17:42+09:00",
     "pc/article/show/4476": "2026-11-30T22:50+09:00"
