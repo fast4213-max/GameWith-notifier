@@ -1,6 +1,7 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/7406/articles/67260",
     "gamedb/811/articles/67252",
     "gamedb/12724/articles/67261",
     "gamedb/19551",
@@ -1852,6 +1853,7 @@
     "gamedb/7406/articles/65115": "2026-11-04T22:20+09:00",
     "gamedb/7406/articles/65836": "2026-11-16T20:00+09:00",
     "gamedb/7406/articles/66511": "2026-12-01T17:00+09:00",
+    "gamedb/7406/articles/67260": "2026-12-14T20:30+09:00",
     "gamedb/7417/articles/65495": "2026-11-09T17:54+09:00",
     "gamedb/7417/articles/66690": "2026-12-03T18:57+09:00",
     "gamedb/7432/articles/66516": "2026-12-01T16:29+09:00",
