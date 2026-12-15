@@ -1,6 +1,9 @@
 {
   "consecutive_errors": 0,
   "known_ids": [
+    "gamedb/19571",
+    "gamedb/687/articles/67347",
+    "gamedb/4417/articles/67346",
     "gamedb/18826/articles/67269",
     "gamedb/19171/articles/65843",
     "lp.gamewith.jp/wutheringwaves/vtuber_vol2",
@@ -1639,6 +1642,7 @@
     "gamedb/19550/articles/67234": "2026-12-14T11:30+09:00",
     "gamedb/19551": "2026-12-14T19:10+09:00",
     "gamedb/19568": "2026-12-15T15:50+09:00",
+    "gamedb/19571": "2026-12-15T19:40+09:00",
     "gamedb/1990/articles/64002": "2026-10-05T11:20+09:00",
     "gamedb/2022/articles/64631": "2026-10-20T13:30+09:00",
     "gamedb/2022/articles/66176": "2026-11-24T16:20+09:00",
@@ -1728,6 +1732,7 @@
     "gamedb/4417/articles/65530": "2026-11-09T18:20+09:00",
     "gamedb/4417/articles/65988": "2026-11-19T11:30+09:00",
     "gamedb/4417/articles/66796": "2026-12-04T17:50+09:00",
+    "gamedb/4417/articles/67346": "2026-12-15T19:10+09:00",
     "gamedb/4432/articles/66296": "2026-11-26T15:20+09:00",
     "gamedb/4453/articles/63855": "2026-09-30T17:30+09:00",
     "gamedb/4465/articles/64111": "2026-10-08T11:30+09:00",
@@ -1852,6 +1857,7 @@
     "gamedb/6848/articles/64596": "2026-10-19T17:50+09:00",
     "gamedb/687/articles/64324": "2026-10-13T19:50+09:00",
     "gamedb/687/articles/65589": "2026-11-10T19:10+09:00",
+    "gamedb/687/articles/67347": "2026-12-15T19:20+09:00",
     "gamedb/69/articles/63932": "2026-10-01T17:00+09:00",
     "gamedb/69/articles/66020": "2026-11-19T16:00+09:00",
     "gamedb/69/articles/66286": "2026-11-26T13:30+09:00",
