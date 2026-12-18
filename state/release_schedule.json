@@ -65,11 +65,11 @@
       "url": "https://gamewith.jp/gamedb/15560"
     },
     "15584": {
-      "date_text": "27年2月",
+      "date_text": "2月28日",
       "image_url": "https://img.gamewith.jp/gamedb/games/icons/36772dc7b3606ae43043049f6b5c768c.jpg",
       "last_seen": "2026-12-18",
-      "notified": false,
-      "precision": "month",
+      "notified": true,
+      "precision": "day",
       "title": "この素晴らしい世界に祝福を！ ～この愛すべき街に繁栄を！～",
       "url": "https://gamewith.jp/gamedb/15584"
     },
